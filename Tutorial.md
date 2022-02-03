@@ -36,6 +36,21 @@ For this, we'll start with Alchemy and Runic Enchanting.
 To start Alchemy, we'll first need some herbs.
 Nightshade is the current only herb featured in the mod. It's a blue-ish flower with a yellow core. Found in the Nether, in soul biomes, or across all of the end.
 
+Using these herbs and other items, we can craft **2** types of flasks. These flasks work as buff potions. They last 10 minutes when drinked, but you can only use one of these at the time, so choose wisely depending on your gameplay style/role.
+
+First, we will need to craft an empty spectral flask.
+
+![](https://i.ibb.co/ysP60Hm/Empty-Spectral-Flask-Craft.png)
+
+Then, we can choose to craft any of the two flasks.
+The first flask is great for a DPS-like playstyle/role. It is the **Spectral Power Flask**. This flask will give you bonus magic damage on every hit. It goes well with food like **Souffle with french fries**.
+
+![](https://i.ibb.co/KKyrvSM/Power-Flask-Craft.png)
+
+The second flask is a more tank-focused one. The **Spectral Stamina Flask**. This flask will give you 3 bonus hearts of HP. Great if you want to play a tank-like role, or if you are struggling with your current health when fighting some kind of boss.
+
+![](https://i.ibb.co/wZkYjm3/Stamina-Flask-Craft.png)
+
 
 ### Enchanting and Disenchanting
 Enchanting is currently being developed on. Please be patient for future updates where new enchantments will be added.
