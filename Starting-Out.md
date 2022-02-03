@@ -26,7 +26,8 @@ If you're playing in multiplayer, you may want to craft yourself a **Gladiator's
 But be careful! If you do not have any CC effect active, the cooldown of the item will be doubled, so you'll have to wait a minute to use it again, instead of 30s.
 This is pretty useful in PvP scenarios where players already have their covenant's artifact.
 
-The Gladiator's Medallion recipe is
+**The Gladiator's Medallion recipe is**
+
 ![](https://i.ibb.co/KrVh6K8/Gladiator-s-Medallion-Craft.png)
 
 # Early/Mid Gameplay: Buffing you and your gear
