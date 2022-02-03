@@ -58,8 +58,9 @@ The effect gives you 6 extra HP (3 hearts)
 
 ## Runic Enchanting
 
-### **Runned Copper Wand**
+### **Runed Copper Wand**
 This is the essential tool for runic enchanting. Used to enchant and disenchant items in a crafting table.
+_The Runed Copper Wand will not be consumed when crafting, instead, it'll get damaged. You can repair it using another wand with an anvil._
 
 ![](https://i.ibb.co/LQNsKyg/Runed-copper-wand-Craft.png)
 
