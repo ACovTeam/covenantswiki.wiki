@@ -55,3 +55,19 @@ The second flask is a more tank-focused one. The **Spectral Stamina Flask**. Thi
 
 ### Enchanting and Disenchanting
 Enchanting is currently being developed on. Please be patient for future updates where new enchantments will be added.
+
+# Creating your artifact
+## Getting a memory
+Once you've prepared to fight, it's time to get a memory of a soul.
+
+The Memories of souls work as a base to forge an artifact. Souls that are linked with the artifact.
+To get a memory, you first need to get a **trapped memory**. These are currently dropped by bosses.
+
+When using the trapped memory, you will release a memory (Be careful, it drops!), that will be completely random, so it is quite possible that the first time you get a memory from another covenant. In that case you may consider switching or trying to get more trapped souls.
+
+* For the Wither: You have a 15% chance of getting a container of a memory per kill.
+* For the Ender Dragon: You have a 100% chance of getting a container on the first kill, then a 40% chance for each kill.
+
+## Crafting the artifact
+Now that you got the memory, you will need to craft a soul forge to be able to forge the artifact you desire.
+
