@@ -109,5 +109,6 @@ The Enchanting Vellums work as a container (Like an enchanting book) for runic e
 Usage: /roll
 
 The roll command serves the purpose of simulating the roll of a dice. Giving you a number between 1-10.
-This might be useful to roll items when killing bosses in a group. This is inspired from the classic /roll practice from WoW, where the player that gets the highest number, keeps the item.
+This might be useful to roll items when killing bosses in a group. Inspired from the classic /roll practice from WoW, where the player that gets the highest number, keeps the item.
+
 (This does not guarantee that the player with the highest number will get an item, it's just a feature that players can use to manage drop distribution)
