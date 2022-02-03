@@ -24,9 +24,18 @@ The other option is via crafting a **Renown of Loyalty**, which will set your cu
 # PvP Utilities
 If you're playing in multiplayer, you may want to craft yourself a **Gladiator's Medallion**, when using this item, you remove any active crowd control (CC) effects (Stuns and slows), plus getting speed to escape or make your outplay in your oponent(s). This has a 30s cooldown. It's like using milk, but without waiting.
 But be careful! If you do not have any CC effect active, the cooldown of the item will be doubled, so you'll have to wait a minute to use it again, instead of 30s.
+This is pretty useful in PvP scenarios where players already have their covenant's artifact.
 
 The Gladiator's Medallion recipe is
+![](https://i.ibb.co/KrVh6K8/Gladiator-s-Medallion-Craft.png)
+
+# Early/Mid Gameplay: Buffing you and your gear
+Now that you're leveling your renown, it's time to get prepared to fight some of the vanilla bosses, so you can start crafting your artifact.
+For this, we'll start with Alchemy and Runic Enchanting.
+### Alchemy
+To start Alchemy, we'll first need some herbs.
+Nightshade is the current only herb featured in the mod. It's a blue-ish flower with a yellow core. Found in the Nether, in soul biomes, or across all of the end.
 
 
-# Early/Mid Gameplay: Buffs
-Now that you're getting renown, it's time to 
+### Enchanting and Disenchanting
+Enchanting is currently being developed on. Please be patient for future updates where new enchantments will be added.
