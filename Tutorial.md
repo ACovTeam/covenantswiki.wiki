@@ -43,6 +43,7 @@ First, we will need to craft an empty spectral flask.
 ![](https://i.ibb.co/ysP60Hm/Empty-Spectral-Flask-Craft.png)
 
 Then, we can choose to craft any of the two flasks.
+
 The first flask is great for a DPS-like playstyle/role. It is the **Spectral Power Flask**. This flask will give you bonus magic damage on every hit. It goes well with food like **Souffle with french fries**.
 
 ![](https://i.ibb.co/KKyrvSM/Power-Flask-Craft.png)
