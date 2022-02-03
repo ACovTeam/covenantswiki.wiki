@@ -1,10 +1,27 @@
-Welcome to the Covenants' mod wiki.
+
+Welcome to the Covenants Mod Wiki.
 
 In the **"Home"** section, you will find basic info about the mod (Crafting, features, etc)
 In the **"Tutorial"** section you will see tutorials to get started with the mod, and progressing through from early to end game.
 
 Before continuing, keep in mind that the mod is currently in BETA, lots of features weren't added yet, though the wiki will only contain info for the features that are inside the mod, some may be incorrect.
 
+# About the covenants
+These brief summaries of each covenants are taken directly from [WoW's wiki](wowpedia.fandom.com).
+
+## Kyrian
+_"The kyrian of Bastion are one of the Covenants in the Shadowlands. They are a race of angelic beings that serve as soul guides whose discipline and duty compels them to safeguard souls from the mortal realm as they pass into the Shadowlands. They are messengers, couriers, and some of the purest souls in the realm of death."_
+
+Inside Minecraft, the Kyrian serve as angelic guards. Your purpose is to bring justice to the overworld, and punish those who don't comply to it.
+
+## Necrolord
+_"The warlike necrolords of Maldraxxus, also called the Maldraxxi, are one of the Covenants in the Shadowlands. They forge the undead armies that serve as the first line of defense for the Shadowlands and honor those who seek power and glory in battle. All Necrolords receive a portion of the Primus' power in order to carry out their duty."_
+
+Inside Minecraft, the Necrolord serve as brute front-line warriors whose purpose is to fight and conquer the undead's infection in the overworld.
+
+## Night Fae
+
+## Venthyr
 
 # Crafting Recipes
 In this section you will find all the crafting recipes available in the mod.
