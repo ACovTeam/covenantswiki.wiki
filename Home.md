@@ -10,18 +10,25 @@ Before continuing, keep in mind that the mod is currently in BETA, lots of featu
 These brief summaries of each covenants are taken directly from [WoW's wiki](wowpedia.fandom.com).
 
 ## Kyrian
-_"The kyrian of Bastion are one of the Covenants in the Shadowlands. They are a race of angelic beings that serve as soul guides whose discipline and duty compels them to safeguard souls from the mortal realm as they pass into the Shadowlands. They are messengers, couriers, and some of the purest souls in the realm of death."_
+_"The Kyrian of Bastion are one of the Covenants in the Shadowlands. They are a race of angelic beings that serve as soul guides whose discipline and duty compels them to safeguard souls from the mortal realm as they pass into the Shadowlands. They are messengers, couriers, and some of the purest souls in the realm of death."_
 
 Inside Minecraft, the Kyrian serve as angelic guards. Your purpose is to bring justice to the overworld, and punish those who don't comply to it.
 
 ## Necrolord
-_"The warlike necrolords of Maldraxxus, also called the Maldraxxi, are one of the Covenants in the Shadowlands. They forge the undead armies that serve as the first line of defense for the Shadowlands and honor those who seek power and glory in battle. All Necrolords receive a portion of the Primus' power in order to carry out their duty."_
+_"The warlike Necrolords of Maldraxxus, also called the Maldraxxi, are one of the Covenants in the Shadowlands. They forge the undead armies that serve as the first line of defense for the Shadowlands and honor those who seek power and glory in battle. All Necrolords receive a portion of the Primus' power in order to carry out their duty."_
 
-Inside Minecraft, the Necrolord serve as brute front-line warriors whose purpose is to fight and conquer the undead's infection in the overworld.
+Inside Minecraft, the Necrolord serve as brute front-line warriors whose purpose is to fight and conquer the undead's plague in the overworld that is causing pure chaos.
 
 ## Night Fae
+_"The mystic Night Fae of Ardenweald fiercely defend the spirits of nature from those who would deprive them of rebirth. They tend those who pass on with a deep connection to nature, retrieving the anima from mortal souls and infusing it into slumbering spirits, rejuvenating their lives with the remnants of the old."_
+
+Inside Minecraft, the Night Fae serve as the guards of nature. Your purpose is to defend nature of the overworld at all costs, and hunt all threats.
 
 ## Venthyr
+_"The Venthyr of Revendreth are vampiric punishers of the unworthy, charged with rehabilitating the sinful souls. Souls who are successfully rehabilitated can then choose to be sent to another realm to serve for eternity, or become a venthyr themselves and continue the cycle as an instrument of repentance."_
+
+Inside Minecraft, as a Venthyr you serve as the punisher of the wicked ones in the overworld that aren't worthy to be on any covenant, and deserve to be thrown into the nether.
+
 
 # Crafting Recipes
 In this section you will find all the crafting recipes available in the mod.
