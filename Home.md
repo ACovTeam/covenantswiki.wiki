@@ -1,7 +1,7 @@
 Welcome to the Covenants' mod wiki.
 
 In the **"Home"** section, you will find basic info about the mod (Crafting, features, etc)
-In the **"Starting Out"** section you will see tutorials to get started with the mod, and progressing through from early to end game.
+In the **"Tutorial"** section you will see tutorials to get started with the mod, and progressing through from early to end game.
 
 Before continuing, keep in mind that the mod is currently in BETA, lots of features weren't added yet, though the wiki will only contain info for the features that are inside the mod, some may be incorrect.
 
