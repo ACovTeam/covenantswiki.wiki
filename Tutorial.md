@@ -71,3 +71,6 @@ When using the trapped memory, you will release a memory (Be careful, it drops!)
 ## Crafting the artifact
 Now that you got the memory, you will need to craft a soul forge to be able to forge the artifact you desire.
 
+![](https://i.ibb.co/H480481/Soul-Forge-Craft.png)
+
+After crafting the soul forge. You just need to put the memory on it, and forge it. You will need at least renown 60 with the covenant of the artifact you're about to forge.
