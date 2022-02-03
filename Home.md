@@ -10,23 +10,68 @@ Before continuing, keep in mind that the mod is currently in BETA, lots of featu
 In this section you will find all the crafting recipes available in the mod.
 _Don't forget to use JEI to check the recipes in-game!_
 
-## **Scroll of Loyalty (Utility)**
+## Utilities
+
+### **Scroll of Loyalty (Utility)**
 This item will set your renown level to 40. Does not work if your renown level is already at 40 or more.
 
 
 ![](https://i.ibb.co/z7p0DbR/Scroll-of-Loyalty-Craft.png)
 
-## **Gladiator's Medallion (Utility)**
+### **Gladiator's Medallion (Utility)**
 This item removes Crowd Control effects from you (30s Cooldown). Useful in PvP. If used without any CC effect, you are punished with double the cooldown.
 
 ![](https://i.ibb.co/KrVh6K8/Gladiator-s-Medallion-Craft.png)
 
-## **Souffle with french fries (Food)**
+### **Souffle with french fries (Food)**
 This food will grant you **Critical Strike I**, an effect that gives you extra damage when hitting critical strikes. Lasts 10 minutes, you need 10 seconds to eat the food.
 
 ![](https://i.ibb.co/NrFTzPP/Souffle-Craft.png)
 
-## **Soul Forge (Block)**
+## Blocks
+
+### **Soul Forge (Block)**
 This block works as a forge for Covenant's Artifacts. You will need a **memory from a soul** and at least renown 60 with the artifact's covenant. Learn more about this process in the tutorial section of this wiki.
 
 ![](https://i.ibb.co/H480481/Soul-Forge-Craft.png)
+
+## Alchemy
+
+### **Empty Spectral Flask**
+This item works as an empty bottle to make flasks. Learn more about this in the tutorial.
+
+![](https://i.ibb.co/ysP60Hm/Empty-Spectral-Flask-Craft.png)
+
+### **Spectral Flask of Power**
+This item gives you **Spectral Power** for 10 minutes when you drink it. It is a flask effect and other similar effects will be removed on consuming.
+The effect gives you a damage boost on hit.
+
+![](https://i.ibb.co/KKyrvSM/Power-Flask-Craft.png)
+
+### **Spectral Flask of Stamina**
+This item gives you **Spectral Stamina** for 10 minutes when you drink it. It is a flask effect and other similar effects will be removed on consuming.
+The effect gives you 6 extra HP (3 hearts)
+
+![](https://i.ibb.co/wZkYjm3/Stamina-Flask-Craft.png)
+
+## Runic Enchanting
+
+### **Runned Copper Wand**
+This is the essential tool for runic enchanting. Used to enchant and disenchant items in a crafting table.
+
+![](https://i.ibb.co/LQNsKyg/Runed-copper-wand-Craft.png)
+
+### **Sacred Shards**
+Sacred Shards are small enchanting gems used to craft vellums.
+
+![](https://i.ibb.co/tB7ts41/Sacred-Shard-Crafts.png)
+
+### **Eternal Crystals**
+Eternal Crystals are big enchanting gems crafted using 3 sacred shards. They are used to apply enchantments to vellums.
+
+![](https://i.ibb.co/dB77YZN/Eternal-Crystal-Craft.png)
+
+### **Empty Enchanting Vellum**
+The Enchanting Vellums work as a container (Like an enchanting book) for runic enchantments.
+
+![](https://i.ibb.co/XzkK5X2/Empty-Enchantment-Vellum-Craft.png)
