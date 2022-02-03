@@ -20,3 +20,13 @@ The first one is by drops, doing these activities:
 The other option is via crafting a **Renown of Loyalty**, which will set your current renown level to 40. For this you'll need to progress a little through the nether and the new caves, getting both glowstone and glowing ink stacks.
 
 ![](https://i.ibb.co/z7p0DbR/Scroll-of-Loyalty-Craft.png)
+
+# PvP Utilities
+If you're playing in multiplayer, you may want to craft yourself a **Gladiator's Medallion**, when using this item, you remove any active crowd control (CC) effects (Stuns and slows), plus getting speed to escape or make your outplay in your oponent(s). This has a 30s cooldown. It's like using milk, but without waiting.
+But be careful! If you do not have any CC effect active, the cooldown of the item will be doubled, so you'll have to wait a minute to use it again, instead of 30s.
+
+The Gladiator's Medallion recipe is
+
+
+# Early/Mid Gameplay: Buffs
+Now that you're getting renown, it's time to 
