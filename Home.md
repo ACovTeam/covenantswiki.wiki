@@ -7,7 +7,7 @@ In the **"Tutorial"** section you will see tutorials to get started with the mod
 Before continuing, keep in mind that the mod is currently in BETA, lots of features weren't added yet, though the wiki will only contain info for the features that are inside the mod, some may be incorrect.
 
 # About the covenants
-These brief summaries of each covenants are taken directly from [WoW's wiki](wowpedia.fandom.com).
+These brief summaries of each covenants are taken directly from [Wowpedia](https://wowpedia.fandom.com/wiki/Wowpedia)
 
 ## Kyrian
 _"The Kyrian of Bastion are one of the Covenants in the Shadowlands. They are a race of angelic beings that serve as soul guides whose discipline and duty compels them to safeguard souls from the mortal realm as they pass into the Shadowlands. They are messengers, couriers, and some of the purest souls in the realm of death."_
