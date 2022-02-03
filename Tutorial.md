@@ -16,7 +16,7 @@ The first one is by drops, doing these activities:
 *  Killing players (Will grant you at least 1 level if the player's renown is higher than yours)
 *  Leveling up (Every time you level up in vanilla, you have a small chance of getting a renown level)
 
-The other option is via crafting a **Renown of Loyalty**, which will set your current renown level to 40. For this you'll need to progress a little through the nether and the new caves, getting both glowstone and glowing ink stacks.
+The alternative option is via crafting a **Scroll of Loyalty**, which will set your current renown level to 40. For this you'll need to progress a little through the nether and the new caves, getting both glowstone and glowing ink stacks.
 
 ![](https://i.ibb.co/z7p0DbR/Scroll-of-Loyalty-Craft.png)
 
