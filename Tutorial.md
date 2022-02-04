@@ -4,7 +4,7 @@ To start using the mod, you have to choose a covenant. To choose one, you have t
 
 ![](https://i.ibb.co/9nGvXsy/1.png)
 
-Remember: Each covenant has their own artifact with unique abilities. Choose wisely according to your playstyle! This is an important decision when starting, but you can change your covenant at any moment. The problem of swapping covenants is that you lose all of your renown, so, make sure the sacrifice is worth it.
+Remember: Each covenant has their own artifact with unique abilities. Choose wisely according to your playstyle! This is an important decision when starting, but you can change your covenant at any moment. The problem of swapping covenants is that you lose all of your renown, so make sure the sacrifice is worth it.
 
 # Getting renown
 Now it's time to show your loyalty to your covenant.
