@@ -112,3 +112,18 @@ The roll command serves the purpose of simulating the roll of a dice. Giving you
 This might be useful to roll items when killing bosses in a group. Inspired from the classic /roll practice from WoW, where the player that gets the highest number, keeps the item.
 
 (This does not guarantee that the player with the highest number will get an item, it's just a feature that players can use to manage drop distribution)
+
+# Gamerules
+
+## allowArtifactAbilities
+
+Default: True
+
+This gamerule allows (if true) or stops (if false) the player from using abilities from their artifacts. As it's a gamerule, it is applied world-wide. Useful for world lobbies in modpack servers, if not using a permission-based protection system.
+
+## allowPvPInteractions
+
+Default: True
+
+This gamerule allows (if true) any PvP-related interaction with covenant abilities. 
+
