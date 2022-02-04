@@ -107,7 +107,7 @@ The Enchanting Vellums work as a container (Like an enchanting book) for runic e
 ### **Lightless Force (Enchant)**
 Lightless Force is a damage type of runic enchant usable in weapons.
 
-When applied to a weapon, every attack has a 40% chance of reflecting half of the damage to the nearest entity that is not a player. When Lightless Force does damage, it has a 20% chance to explode, stunning the target for 2 seconds.
+When applied to a weapon, every attack has a 20% chance of reflecting half of the damage to the victim. When Lightless Force does damage, it has a 10% chance to explode, stunning the target for 2 seconds.
 
 
 
