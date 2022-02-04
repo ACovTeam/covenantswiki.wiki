@@ -94,7 +94,7 @@ Sacred Shards are small enchanting gems used to craft vellums.
 ![](https://i.ibb.co/tB7ts41/Sacred-Shard-Crafts.png)
 
 ### **Eternal Crystals**
-Eternal Crystals are big enchanting gems crafted using 3 sacred shards. They are used to apply enchantments to vellums.
+Eternal Crystals are the main enchanting gems, crafted using 3 sacred shards. They are used to apply enchantments to vellums.
 
 ![](https://i.ibb.co/dB77YZN/Eternal-Crystal-Craft.png)
 
