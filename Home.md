@@ -144,4 +144,19 @@ Pepes are adorable birds that can be found rarely. Will serve as great companion
 Vanilla Pepe is the default cream-colored Pepe. It is rarely found everywhere. Cannot be tamed, yet.
 
 ### Demon Hunter Pepe
-The wicked demon hunter pepe. 
+Not implemented yet.
+
+### Ascended Pepe (Kyrian)
+Not implemented yet.
+
+### Necro Pepe (Necrolord)
+Not implemented yet.
+
+### Fae Pepe (Night Fae)
+Not implemented yet.
+
+### Wicked Pepe (Venthyr)
+Not implemented yet.
+
+### Mawsworn Pepe (Mawsworn)
+Not implemented yet.
