@@ -135,3 +135,13 @@ Default: True
 
 This gamerule allows (if true) any PvP-related interaction with covenant abilities. 
 
+# Entities
+
+## Pepes
+Pepes are adorable birds that can be found rarely. Will serve as great companions in future updates.
+
+### Vanilla Pepe
+Vanilla Pepe is the default cream-colored Pepe. It is rarely found everywhere. Cannot be tamed, yet.
+
+### Demon Hunter Pepe
+The wicked demon hunter pepe. 
