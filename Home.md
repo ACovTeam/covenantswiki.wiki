@@ -2,9 +2,11 @@
 Welcome to the Covenants Mod Wiki.
 
 In the **"Home"** section, you will find basic info about the mod (Crafting, features, etc)
+
 In the **"Tutorial"** section you will see tutorials to get started with the mod, and progressing through from early to end game.
 
-Before continuing, keep in mind that the mod is currently in BETA, lots of features weren't added yet, though the wiki will only contain info for the features that are inside the mod, some may be incorrect.
+
+Before continuing, keep in mind that the mod is currently in BETA, lots of features weren't added yet, though the wiki will only contain info for the features that are inside the mod, some may be incorrect. If you find any bug, please report it by opening an issue in the [Curseforge page](https://www.curseforge.com/minecraft/mc-mods/covenants-choose-your-purpose).
 
 # About the covenants
 These brief summaries of each covenants are taken directly from [Wowpedia](https://wowpedia.fandom.com/wiki/Wowpedia)
